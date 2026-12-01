@@ -10,6 +10,17 @@
     Scarce data, broken texts, scripts that fail your tokenizer: NLP for ancient
     languages, from Sumerian to Mayan.
 
+- date: "2026-12-16"
+  title: "Computational History Workshop: From Archive to Data, Critical Reading in the Age of Language Models"
+  role: Organisers and instructors (Shai Gordin and Stav Klein)
+  place: Historical Society of Israel, Jerusalem
+  upcoming: true
+  confirm: true
+  description: >-
+    A one-day hands-on workshop for history graduate students: turning archival
+    sources into data with language models, and checking critically what the
+    machine returns.
+
 - date: "2025"
   title: Digital Ancient Near Eastern Studies (DANES) 2025
   role: Organisers
