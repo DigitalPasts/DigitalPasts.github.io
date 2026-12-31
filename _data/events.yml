@@ -1,0 +1,105 @@
+# Events the lab organised or co-organised, newest first.
+# confirm: true = details from Drive folders, not the CV; please check.
+
+- date: "2027-08-18"
+  title: "ALP 2027: The Third Workshop on Ancient Language Processing"
+  role: Organisers, with the EvaCun 2027 shared task on OCR for cuneiform
+  place: ACL 2027, Kyoto, Japan
+  url: https://www.ancientnlp.com/alp2027/
+  upcoming: true
+  strand: alp
+  confirm: true
+  description: >-
+    Scarce data, broken texts, scripts that fail your tokenizer: NLP for ancient
+    languages, from Sumerian to Mayan. EvaCun training data is released on
+    1 February 2027.
+
+- date: "2026-12-16"
+  title: "From Archive to Data: Computational History Workshop"
+  role: Instructors (Shai Gordin, Stav Klein and Yael Assouline)
+  place: Van Leer Jerusalem Institute, with Fulbright Israel and the Historical Society of Israel
+  url: https://digitalpasts.github.io/ScHack2026/workshop1612/
+  strand: danes
+  description: >-
+    A one-day hands-on workshop for history graduate students on turning archival
+    sources into data with language models and reading the output critically.
+    Slides, exercises and an offline copy of the bilingual exercise site are open
+    on Zenodo (doi:10.5281/zenodo.25344472, CC BY 4.0).
+
+- date: "2026-11-17"
+  end_date: "2026-12-15"
+  title: "Archaeology and Digital Humanities: departmental seminar series"
+  role: Organisers (Inna Kizhner)
+  place: Department of Land of Israel Studies and Archaeology, Ariel University
+  strand: danes
+  description: >-
+    Katrin Levy on Old English doomsday sermons, Gadi Herzlinger (Haifa) on
+    computational prehistoric archaeology, Asaf Gayer on early Jewish script,
+    and Elena Chepel (Vienna) on handwritten text recognition for Greek papyri.
+
+- date: "2026-07-06"
+  end_date: "2026-07-10"
+  title: "DANES ScHack 2026: the first DANES Summer School and Hackathon"
+  role: Academic coordinator (Shai Gordin); track teachers Shai Gordin (ALP) and Stav Klein (network analysis)
+  place: University of Turin, Italy
+  strand: danes
+  description: >-
+    Three tracks taught in the morning and hacked on in the afternoon: Ancient
+    Language Processing, computer vision and 3D for material culture, and
+    network analysis. Students from BA to faculty level brought their own
+    research data.
+
+- date: "2025"
+  title: Digital Ancient Near Eastern Studies (DANES) 2025
+  role: Organisers
+  strand: danes
+  confirm: true
+
+- date: "2025-05"
+  title: "ALP 2025: Second Workshop on Ancient Language Processing, with the EvaCun 2025 shared task"
+  role: Co-organisers and proceedings editors
+  strand: alp
+  place: NAACL 2025, Albuquerque, US
+  url: https://aclanthology.org/2025.alp-1.0/
+
+- date: "2024-12"
+  title: Digital Ancient Near Eastern Studies (DANES) 2024, with a workshop on fine-tuning LLMs
+  role: Organisers
+  strand: danes
+  confirm: true
+
+- date: "2024-08"
+  title: "ML4AL 2024: First Workshop on Machine Learning for Ancient Languages"
+  role: Co-organisers and proceedings editors
+  strand: alp
+  place: ACL 2024, Bangkok, Thailand
+  url: https://aclanthology.org/2024.ml4al-1.0
+
+- date: "2023-09-07"
+  title: "ALP 2023: First Workshop on Ancient Language Processing"
+  strand: alp
+  role: Co-organisers (with A. Anderson, B. Li, Y. Liu, M. C. Passarotti)
+  place: RANLP 2023, Varna, Bulgaria
+  url: https://www.ancientnlp.com/alp2023/
+
+- date: "2023-09-04"
+  title: "ALT 2023: Ancient Language Translation Workshop, with the EvaCun cuneiform MT task"
+  strand: alp
+  role: Co-organisers (with B. Li)
+  place: MT Summit 2023, Macau
+  url: https://digitalpasts.github.io/EvaCUN/
+
+- date: "2023-02-19"
+  end_date: "2023-02-21"
+  title: "Digital Ancient Near Eastern Studies: Computational Perspectives on Ancient Near Eastern Literature, Art and Material Culture"
+  strand: danes
+  role: Organisers (with H. Mara and G. Stanovsky); founded the DANES network
+  place: Tel Aviv University and Ariel University
+  url: https://digitalpasts.github.io/DANES/
+
+- date: "2020-02-19"
+  end_date: "2020-02-20"
+  title: "Human–Machine Cooperation in Archaeology, Epigraphy and Ancient History"
+  role: Organisers
+  place: Ariel University
+  url: /file_links/Abstracts_conference_2020.pdf

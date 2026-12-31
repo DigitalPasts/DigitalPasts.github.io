@@ -1,0 +1,9 @@
+<section class="highlights{% if include.items.size == 3 %} highlights-3{% endif %}" aria-label="Highlights">
+  {% for h in include.items %}
+  {% if h.url %}{% assign href = h.url %}{% if href contains '://' %}{% else %}{% assign href = h.url | relative_url %}{% endif %}<a class="hl" href="{{ href }}">{% else %}<div class="hl">{% endif %}
+    <p class="hl-tag">{{ h.tag }}</p>
+    <h3>{{ h.title }}</h3>
+    <p>{{ h.text }}</p>
+  {% if h.url %}</a>{% else %}</div>{% endif %}
+  {% endfor %}
+</section>

@@ -1,0 +1,8 @@
+{% assign p = include.pub %}
+<li class="pub" data-type="{{ p.type }}">
+  {% if include.short %}<span class="pub-text"><b>{{ p.title }}</b><br><span class="meta">{{ p.venue }}{% if p.details contains "accepted" %}, accepted{% endif %} · {{ p.year }}</span></span>
+  {% else %}<span class="pub-text">{% if p.citation %}{{ p.citation | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% else %}{{ p.authors }} ({{ p.year }}). {% if p.title %}“{{ p.title }}.”{% endif %}{% if p.venue %} <i>{{ p.venue }}</i>{% endif %}{% if p.details %}, {{ p.details }}{% endif %}.{% endif %}</span>{% endif %}
+  {% if p.doi %}<a class="pub-link" href="https://doi.org/{{ p.doi | remove: 'https://doi.org/' }}">DOI</a>{% endif %}
+  {% if p.url %}<a class="pub-link" href="{{ p.url }}">{% if p.url contains "doi.org" %}DOI{% elsif p.url contains "arxiv" %}arXiv{% else %}Link{% endif %}</a>{% endif %}
+  {% include confirm.html item=p %}
+</li>

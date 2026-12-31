@@ -1,0 +1,49 @@
+# Achievement cards shown instead of number strips.
+# Each page (home, alp, teaching) has 3-4 items: tag (venue or year), title (the claim), text (one line), url.
+home:
+  - tag: ACL · NAACL · RANLP
+    title: We helped found Ancient Language Processing as a field of NLP
+    text: Five international workshops since 2023. ALP 2027 comes to ACL in Kyoto with a new shared task on cuneiform OCR.
+    url: /alp/
+  - tag: ICLR 2025 · WACV 2027
+    title: Computer vision for cuneiform at leading AI venues
+    text: ProtoSnap aligns sign prototypes to tablet photos, and our self-supervised sign model follows at the WACV 2027 VisionDocs workshop.
+    url: https://openreview.net/forum?id=XHTirKsQV6
+  - tag: Scientific Data 2026
+    title: 44 tablets from the Sulaymaniyah Museum, open in 3D
+    text: Micron-scale scans that bring out faint signs, seal impressions and fingerprints, free for scholars and machine learning.
+    url: https://doi.org/10.1038/s41597-026-08923-4
+  - tag: Fulbright Israel · DANES
+    title: Training historians to work with AI
+    text: '"From Archive to Data" in Jerusalem and the DANES Summer School and Hackathon in Turin, with all materials open.'
+    url: /teaching/
+
+alp:
+  - tag: Since 2023
+    title: A workshop series at the main NLP conferences
+    text: ALP and its predecessors at RANLP, MT Summit, ACL and NAACL, co-organised by the lab. ALP 2027 is at ACL in Kyoto.
+    url: https://www.ancientnlp.com/alp2027/
+  - tag: EvaCun shared tasks
+    title: Shared benchmarks for cuneiform NLP
+    text: Shared tasks on translation and lemmatization, and in 2027 on OCR, give the field common data and comparable results.
+  - tag: ICLR 2025 · WACV 2027
+    title: Reading signs with computer vision
+    text: ProtoSnap and self-supervised sign representations, with Tel Aviv University, Cornell and LMU Munich.
+    url: https://openreview.net/forum?id=XHTirKsQV6
+  - tag: Open tools
+    title: Models scholars use on real tablets
+    text: Akkademia, Atrahasis and the Babylonian Engine (BEn) transliterate, restore and read cuneiform from texts and photos.
+    url: /tools/
+
+teaching:
+  - tag: Turin, July 2026
+    title: The first DANES Summer School and Hackathon
+    text: Three hands-on tracks for students of the ancient Near East, from data to models.
+  - tag: Jerusalem, December 2026
+    title: "From Archive to Data, with Fulbright Israel"
+    text: A computational history workshop for graduate students, with bilingual exercises open to all.
+    url: https://doi.org/10.5281/zenodo.25344472
+  - tag: Since 2023
+    title: A network for digital ancient Near Eastern studies
+    text: DANES conferences, two iDANES special issues and the OpenDANES platform.
+    url: https://opendanes.org/

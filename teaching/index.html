@@ -1,0 +1,69 @@
+---
+title: Teaching & the DANES network
+wide: true
+intro: "We train historians, philologists and archaeologists to treat their sources as data, and computer scientists to read ancient evidence well. Much of this happens through DANES, the Digital Ancient Near Eastern Studies network the lab co-founded in 2023."
+---
+{% assign danes_events = site.data.events | where: "strand", "danes" %}
+{% assign courses = site.data.tools | where: "kind", "Course" %}
+
+{% include highlights.html items=site.data.highlights.teaching %}
+
+<section class="section split">
+  <div class="prose">
+    <h2>The DANES network</h2>
+    <p>DANES connects scholars of the ancient Near East who use digital and computational methods. The lab founded it with a conference at Tel Aviv and Ariel universities in 2023, and Shai Gordin sits on the editorial board of its platform, <a href="https://opendanes.org/">OpenDANES</a>, which publishes papers, tutorials and a monthly newsletter.</p>
+    <p>The network's position paper, <a href="https://doi.org/10.5281/zenodo.10894909"><i>Digital Ancient Near Eastern Studies: A Transition to Arts and Crafts</i></a> (2024), and the two <i>iDANES</i> special issues of <i>it – Information Technology</i> set out how the field should teach and share its methods.</p>
+  </div>
+  <div class="feature-box">
+    <p class="eyebrow">July 2026 · University of Turin</p>
+    <h2>DANES ScHack 2026</h2>
+    <p>The first DANES Summer School and Hackathon. Mornings were taught and afternoons were hackathons on the students' own data, in three tracks:</p>
+    <ul>
+      <li><b>Ancient Language Processing</b>, with Shai Gordin and the CIRCSE team (Università Cattolica, Milan)</li>
+      <li><b>Computer vision and 3D</b> for material culture, with Morris Alper and Steffen Bauer</li>
+      <li><b>Network analysis</b>, with Haleli Harel and Stav Klein</li>
+    </ul>
+    <p class="meta">Shai Gordin was academic coordinator, with local organisers Maurizio Viano, Elena Devecchi and Francesco G. Barsacchi.</p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Courses we teach</h2>
+  <ul class="course-list">
+    <li><b>Ancient Language Processing</b><span>International graduate course, Ariel University with FU Berlin (Eliese-Sophia Lincke), since 2023</span></li>
+    <li><b>Ancient Language Processing Colloquium</b><span>Yearly colloquium of the DANES network, with Katrien De Graef (Ghent University)</span></li>
+    <li><b>Modeling Texts and Maps with Semantic Annotation</b><span>Digital Humanities Summer Institute, University of Victoria, with Chiara Palladino, since 2021</span></li>
+    <li><b>Computational Research in Archaeology and Historical Sources</b><span>R for archaeologists, BA and MA, Ariel University</span></li>
+    <li><b>Ancient Empires from Space</b><span>Introduction to remote sensing, BA and MA, Ariel University</span></li>
+    <li><b>Introduction to Digital Humanities</b><span>Proseminar, BA and MA, Ariel University</span></li>
+    <li><b>Computational Research Seminar in the Humanities</b><span>MA and PhD, Ariel University</span></li>
+  </ul>
+</section>
+
+{% if courses.size > 0 %}
+<section class="section">
+  <h2>Open teaching resources</h2>
+  <ul class="tools">
+    {% for t in courses %}
+    <li class="tool">
+      <span class="eyebrow">Course</span>
+      <h3>{{ t.title }}</h3>
+      <p>{{ t.description }}</p>
+      {% if t.links %}<p class="tool-links">{% for l in t.links %}<a href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<section class="section">
+  <h2>Workshops, schools and seminars</h2>
+  {% for e in danes_events %}
+  <article class="event event-compact">
+    <p class="eyebrow">{{ e.date | slice: 0, 7 }}{% if e.place %} · {{ e.place }}{% endif %}</p>
+    <h3>{% if e.url %}<a href="{{ e.url | relative_url }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %} {% include confirm.html item=e %}</h3>
+    {% if e.description %}<p>{{ e.description }}</p>{% endif %}
+    {% if e.role %}<p class="meta">{{ e.role }}</p>{% endif %}
+  </article>
+  {% endfor %}
+</section>
