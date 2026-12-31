@@ -7,7 +7,7 @@ kind: Dataset
 image: /images/projects/mapa.jpg
 image_alt: "Map of ancient canals around Uruk"
 featured: true
-order: 2
+order: 4
 partners: "[Pelagios Network](https://pelagios.org/), [World Historical Gazetteer](http://whgazetteer.org/), Mark Altaweel (UCL)"
 links:
   - label: Gazetteer on Zenodo

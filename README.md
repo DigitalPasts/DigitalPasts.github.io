@@ -43,3 +43,10 @@ jekyll serve
 ```
 
 Then open <http://localhost:4000>.
+
+## Fields added in December 2026
+
+- `people.yml`: `topic` (one line on the person's research) and `spotlight` (a recent result, shown under "Student work" on the home page).
+- `publications.yml`: `selected: true` (top of Publications and the home page) and `alp: true` (Key papers on the ALP page). List only published or accepted work.
+- `news.yml` and `events.yml`: `strand: alp | danes` places an item on the ALP or Teaching page.
+- ALP and Teaching are pages of their own (`alp/index.html`, `teaching/index.html`); the old `/research/alp/` and `/research/teaching/` addresses redirect there.

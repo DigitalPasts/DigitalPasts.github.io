@@ -100,7 +100,7 @@ projects:
     title: 3D scanning of cuneiform tablets
     theme: artefacts
     status: current
-    summary: 3D models of tablets in the Israel Museum and Bible Lands Museum, and an open dataset.
+    summary: "High-resolution 3D models of tablets, including an open dataset of 44 tablets from the Sulaymaniyah Museum (Scientific Data 2026)."
     collaborators: Mark Altaweel (UCL)
   - slug: archaeomagnetism
     title: Archaeomagnetism of Mesopotamian bricks
@@ -121,13 +121,6 @@ projects:
     theme: space-time
     status: current
     summary: Estimating the dates of broken documents from networks of the people named in them.
-  - slug: mobility
-    title: A Reason to Move
-    theme: space-time
-    status: current
-    confirm: true
-    summary: Computational analysis of movement and sense of place in ancient texts.
-    collaborators: Chiara Palladino (Durham University)
   - slug: metaphor
     title: Metaphor in Akkadian letters
     theme: language

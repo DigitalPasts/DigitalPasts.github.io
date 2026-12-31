@@ -2,25 +2,74 @@
 layout: home
 title: Digital Pasts Lab
 ---
+{% assign people = site.data.people %}
+{% assign students = people | where: "status", "current" | where_exp: "p", "p.group == 'phd' or p.group == 'ma'" %}
+{% assign alumni = people | where: "status", "alumni" %}
+{% assign alp_events = site.data.events | where: "strand", "alp" %}
+{% assign spotlights = people | where: "status", "current" | where_exp: "p", "p.spotlight" %}
+{% assign selected = site.data.publications | where: "selected", true %}
 {% assign featured = site.projects | where: "featured", true | sort: "order" %}
-{% assign talks = site.data.talks | sort: "date" | reverse %}
-{% assign heads = site.data.people | where: "group", "pi" %}
-{% assign head = heads.first %}
 <div class="container">
   <section class="hero">
     <div>
       <h1>{{ site.tagline }}</h1>
-      <p>The Digital Pasts Lab at Ariel University works in Ancient Language Processing, the field of NLP and AI for ancient languages and scripts. We bring philologists, historians and computer scientists together to recognise, translate and analyse texts in Akkadian, Sumerian, Hittite, Elamite and other ancient languages, and to train the next generation of digital humanists.</p>
+      <p>We are a research lab at Ariel University working in <strong>Ancient Language Processing</strong>, the branch of NLP and AI for ancient languages and scripts, and in training humanists to use these methods.</p>
       <div class="hero-actions">
-        <a class="btn" href="{{ site.ben_app }}">Get the Babylonian Engine</a>
-        <a href="{{ '/research/' | relative_url }}">Explore our research →</a>
+        <a class="btn" href="{{ '/alp/' | relative_url }}">What is ALP?</a>
+        <a href="{{ '/research/' | relative_url }}">Current projects →</a>
       </div>
     </div>
     <img src="{{ '/images/projects/ben.jpg' | relative_url }}" alt="Cuneiform tablet with signs detected by the Babylonian Engine outlined. © Yale Babylonian Collection" width="960" height="600">
   </section>
 
+  <section class="impact" aria-label="The lab in numbers">
+    <div><b>{{ alp_events.size }}</b><span>international ALP workshops co-organised at ACL venues, 2023–2027</span></div>
+    <div><b>3</b><span>EvaCun shared tasks setting benchmarks for cuneiform NLP</span></div>
+    <div><b>{{ site.data.tools.size }}</b><span>open tools, models, datasets and courses</span></div>
+    <div><b>{{ students.size }}</b><span>PhD and MA students now in the lab</span></div>
+    <div><b>{{ alumni.size }}</b><span>graduates and former research fellows</span></div>
+  </section>
+
+  <section class="strands">
+    <a class="strand" href="{{ '/alp/' | relative_url }}">
+      <p class="eyebrow">Research strand</p>
+      <h2>Ancient Language Processing</h2>
+      <p>Models, datasets and shared tasks that read, translate and analyse ancient texts, from Sumerian and Akkadian to Hittite, Elamite and Semitic inscriptions.</p>
+      <ul>
+        <li>Co-founded the ALP workshop series; ALP 2027 runs at ACL 2027 in Kyoto</li>
+        <li>Machine translation, OCR and sign recognition for cuneiform</li>
+        <li>The Babylonian Engine brings these models to scholars</li>
+      </ul>
+      <span class="strand-more">Computational impact →</span>
+    </a>
+    <a class="strand strand-sand" href="{{ '/teaching/' | relative_url }}">
+      <p class="eyebrow">Teaching strand</p>
+      <h2>Teaching &amp; the DANES network</h2>
+      <p>We train historians, philologists and archaeologists to work with their sources as data, through the Digital Ancient Near Eastern Studies network and our own courses.</p>
+      <ul>
+        <li>First DANES Summer School and Hackathon, Turin 2026</li>
+        <li>International graduate course in Ancient Language Processing</li>
+        <li>eAkkadian, an open coursebook for digital Assyriology</li>
+      </ul>
+      <span class="strand-more">Pedagogy and community →</span>
+    </a>
+  </section>
+
   <section class="section">
-    <div class="section-head"><h2>Featured research</h2><a href="{{ '/research/' | relative_url }}">All projects</a></div>
+    <div class="section-head"><h2>Student work</h2><a href="{{ '/people/' | relative_url }}">All people</a></div>
+    <ul class="spotlights">
+      {% for p in spotlights limit: 4 %}
+      <li>
+        {% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="" width="56" height="56">{% else %}{% assign parts = p.name | split: " " %}<span class="avatar" aria-hidden="true">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>{% endif %}
+        <div><h3>{{ p.name }}</h3><p class="role">{{ p.role }}</p><p>{{ p.spotlight }}</p></div>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="alumni-line">Where our alumni went: {% assign placed = alumni | where_exp: "p", "p.now" %}{% for p in placed %}<b>{{ p.name }}</b>, {{ p.now }}{% unless forloop.last %}; {% endunless %}{% endfor %}.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><h2>Running now</h2><a href="{{ '/research/' | relative_url }}">All projects</a></div>
     <div class="cards">
       {% for p in featured limit: 3 %}{% include project-card.html project=p %}{% endfor %}
     </div>
@@ -34,18 +83,10 @@ title: Digital Pasts Lab
       </ul>
     </div>
     <div>
-      <div class="section-head"><h2>Talks</h2><a href="{{ '/news/#talks' | relative_url }}">All talks</a></div>
-      <ul class="dated-list">
-        {% for t in talks limit: 3 %}{% include talk.html talk=t %}{% endfor %}
+      <div class="section-head"><h2>Selected papers</h2><a href="{{ '/publications/' | relative_url }}">All publications</a></div>
+      <ul class="pubs pubs-short">
+        {% for p in selected limit: 4 %}{% include publication.html pub=p short=true %}{% endfor %}
       </ul>
     </div>
-  </section>
-
-  <section class="section">
-    <div class="section-head"><h2>People</h2><a href="{{ '/people/' | relative_url }}">Meet the team</a></div>
-    <ul class="faces">
-      {% for p in site.data.people %}{% if p.status == "current" %}<li><a href="{{ '/people/' | relative_url }}" title="{{ p.name }}">{% if p.photo and p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" width="64" height="64">{% else %}{% assign parts = p.name | split: " " %}<span class="avatar" role="img" aria-label="{{ p.name }}">{{ parts.first | slice: 0 }}{{ parts.last | slice: 0 }}</span>{% endif %}</a></li>{% endif %}{% endfor %}
-    </ul>
-    <p style="margin-top:20px">The lab is led by {{ head.name }}, associate professor of ancient Near Eastern history and digital humanities. <a href="{{ '/people/#join' | relative_url }}">Interested in joining?</a></p>
   </section>
 </div>

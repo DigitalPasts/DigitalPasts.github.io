@@ -1,5 +1,7 @@
 # Lab members. status: current | alumni. group: pi | staff | postdoc | phd | ma | intern | collaborator
 # now / now_url: alumni only, current position and a link to it.
+# topic: one line on the person's research, shown under their name.
+# spotlight: a sentence on a recent result, shown in "Student work" on the home page.
 # confirm: true marks entries Shai still needs to confirm (hide once checked).
 # Source: Gordin CV (Sep 2026) and the 2023 members page.
 
@@ -22,11 +24,14 @@
   note: Supported by the Council for Higher Education (VATAT)
   links:
     scholar: https://scholar.google.com/citations?user=TC-tBawAAAAJ
+  topic: Quantitative analysis of ancient material culture, and bias in digitised heritage collections.
 
 - name: Yael Assouline
   role: PhD candidate
   group: phd
   status: current
+  note: Co-supervised with Moshe Blidstein (University of Haifa)
+  topic: Historiolae in ancient magical texts, from Sefer ha-Razim to the Greek Magical Papyri, with LLM-assisted annotation.
 
 - name: Eisam Abu Rabea
   role: PhD candidate
@@ -61,6 +66,8 @@
   links:
     github: https://github.com/stavkl
     website: https://stavkl.github.io/linguistics-for-nlp/
+  topic: Dating broken cuneiform documents from networks of the people named in them.
+  spotlight: "Co-taught the network-analysis track at the first DANES Summer School in Turin, and the Jerusalem workshop on reading archives with language models."
 
 - name: Emma Yavasan
   role: PhD candidate
@@ -70,6 +77,8 @@
   - hittite-ml
   photo: null
   links: {}
+  topic: Hittite texts for machine learning and stylometry.
+  spotlight: "Built and released a glossed Hittite corpus with German translation for machine learning, presented at ALP 2025 (NAACL)."
 
 - name: Matthew Yeater
   role: PhD candidate
@@ -80,6 +89,8 @@
   - niv-louie
   photo: null
   links: {}
+  topic: "Democratizing ancient texts: screen reading and Braille for transliterated cuneiform."
+  spotlight: "Presented Niv Louie, a screen-reading and Braille tool for cuneiform transliteration, at DH 2025 in Lisbon; PhD proposal approved in 2026."
 
 - name: Konstantin Margulyan
   role: MA student
@@ -90,6 +101,8 @@
   - 3d-scanning
   photo: /images/people/kostiya-margulyan.jpg
   links: {}
+  topic: Deep visual analysis of royal style in Neo-Assyrian palace reliefs.
+  spotlight: "Trained models that identify the style of each Assyrian king in palace reliefs and reconstruct damaged scenes; presented at DARIAH 2025 and the Schmidt Sciences HAVI meeting."
 
 - name: Shahar Spencer
   role: MA student, Hebrew University of Jerusalem
@@ -100,6 +113,8 @@
   - evacun
   photo: null
   links: {}
+  topic: Large language models for Akkadian and Sumerian lemmatization.
+  spotlight: "Co-authored the EvaCun 2025 shared task on lemmatization and token prediction with LLMs (ALP 2025)."
 
 - name: Yuval Gershfeld
   role: MA student, Bar-Ilan University

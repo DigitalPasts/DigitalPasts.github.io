@@ -1,17 +1,47 @@
-# Short dated news items for the homepage, newest first.
+# Short dated news items for the home and News pages, newest first.
+# Only things that have happened or are confirmed. Nothing under review or in preparation.
+# strand: alp | danes (optional) tags the item for the ALP or Teaching & DANES page.
 # confirm: true = please check wording or date.
 
-- date: "2026-09-01"
-  text: The lab submitted a proposal to hold ALP 2027, the third Workshop on Ancient Language Processing, with a new EvaCun shared task.
+- date: "2026-12-17"
+  text: "Luis Sáenz and Shai Gordin publish two cuneiform tablets from the Israel Museum in the Israel Exploration Journal (76/2)."
+
+- date: "2026-12-16"
+  text: "Shai Gordin and Stav Klein teach a hands-on workshop for history graduate students on reading archives critically with language models, at the Historical Society of Israel conference in Jerusalem."
+  strand: danes
   confirm: true
 
+- date: "2026-12-08"
+  text: "ALP 2027, the third Workshop on Ancient Language Processing, is accepted at ACL 2027 in Kyoto, with a new EvaCun shared task on OCR for cuneiform."
+  url: https://www.ancientnlp.com/alp2027/
+  strand: alp
+
+- date: "2026-12-01"
+  text: "Our paper on self-supervised learning for cuneiform signs, with LMU Munich, is accepted at the VisionDocs workshop of WACV 2027."
+  url: https://arxiv.org/abs/2611.28712
+  strand: alp
+  confirm: true
+
+- date: "2026-11-26"
+  text: "Scientific Data publishes our open 3D dataset of 44 cuneiform tablets from the Sulaymaniyah Museum, scanned at about 10 µm and processed to reveal faint signs, seal impressions and fingerprints."
+  url: https://doi.org/10.1038/s41597-026-08923-4
+
+- date: "2026-11-17"
+  text: "The lab opens a departmental seminar series on Archaeology and Digital Humanities, with four talks from Ariel, Haifa and Vienna this semester."
+  strand: danes
+
+- date: "2026-07-06"
+  text: "The first DANES Summer School and Hackathon (ScHack) runs at the University of Turin, with tracks in Ancient Language Processing, computer vision and 3D, and network analysis."
+  strand: danes
+
 - date: "2026-06-01"
-  text: "New Schmidt Sciences HAVI grant (2027–2029): \"Tracing the Signs: Multimodal Foundation Models for Ancient Writing\", with Ahmad Al-Jallad, Morris Alper, Ethan Fetaya and Letizia Cerqueglini."
+  text: "New Schmidt Sciences HAVI grant for 2027–2029: \"Tracing the Signs: Multimodal Foundation Models for Ancient Writing\", with Ahmad Al-Jallad, Morris Alper, Ethan Fetaya and Letizia Cerqueglini."
+  strand: alp
   confirm: true
 
 - date: "2026-05-15"
   text: "Our layered annotation workflow for Semitic epigraphy appears at LT4HALA 2026 (LREC)."
-  confirm: true
+  strand: alp
 
 - date: "2026-01-01"
   text: "The lab joins ArchAIa, a Schmidt Sciences HAVI pilot on foundation models for artefacts."
@@ -20,10 +50,12 @@
 - date: "2025-05-01"
   text: "Three lab papers at ALP 2025 (NAACL): EvaCun 2025, Hittite texts for machine learning, and proto-cuneiform account types."
   url: https://aclanthology.org/2025.alp-1.0/
+  strand: alp
 
 - date: "2025-04-24"
   text: "ProtoSnap, prototype alignment for cuneiform signs, presented at ICLR 2025."
   url: https://openreview.net/forum?id=XHTirKsQV6
+  strand: alp
 
 - date: "2025-01-01"
   text: Shai Gordin promoted to Associate Professor.

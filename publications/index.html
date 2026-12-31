@@ -1,10 +1,18 @@
 ---
 title: Publications
 wide: true
-intro: "Papers, books, datasets and software from the lab, newest first, and the press coverage of our work."
+intro: "Published and accepted papers, books, datasets and software from the lab, and the press coverage of our work."
 ---
 {% assign type_order = "article,chapter,edited,proceedings,dataset,software,volume,web,popular,media" | split: "," %}
 {% assign by_year = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+{% assign selected = site.data.publications | where: "selected", true %}
+<section class="selected-pubs">
+  <h2>Selected publications</h2>
+  <ul class="pubs pubs-short pubs-grid">
+    {% for p in selected %}{% include publication.html pub=p short=true %}{% endfor %}
+  </ul>
+</section>
+<h2 class="all-pubs-head">All publications</h2>
 <div class="filters" role="group" aria-label="Filter by type" hidden>
   <button type="button" data-filter="all" aria-pressed="true">All</button>
   <button type="button" data-filter="article" aria-pressed="false">Articles</button>
@@ -15,13 +23,15 @@ intro: "Papers, books, datasets and software from the lab, newest first, and the
   <button type="button" data-filter="software" aria-pressed="false">Software</button>
   <button type="button" data-filter="popular" aria-pressed="false">Popular</button>
 </div>
-{% for y in by_year %}
+{% for y in by_year %}{% assign yr = y.name | plus: 0 %}
+{% if yr < 2022 %}{% unless opened %}<details class="older"><summary>Before 2022</summary>{% assign opened = true %}{% endunless %}{% endif %}
 <section class="year-group">
   <h2>{{ y.name }}</h2>
   <ul class="pubs">
     {% for t in type_order %}{% assign of_type = y.items | where: "type", t %}{% for p in of_type %}{% include publication.html pub=p %}{% endfor %}{% endfor %}
   </ul>
 </section>
+{% if forloop.last and opened %}</details>{% endif %}
 {% endfor %}
 {% if site.data.press %}
 {% assign press = site.data.press | sort: "date" | reverse %}

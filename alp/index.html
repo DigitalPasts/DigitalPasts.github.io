@@ -1,0 +1,60 @@
+---
+title: Ancient Language Processing
+wide: true
+intro: "Ancient Language Processing (ALP) is the branch of natural language processing for ancient languages and scripts. The lab helped found it as a field, and it is now the core of our research."
+---
+{% assign alp_events = site.data.events | where: "strand", "alp" %}
+{% assign alp_pubs = site.data.publications | where: "alp", true %}
+{% assign tools = site.data.tools | where_exp: "t", "t.kind == 'Tool' or t.kind == 'Dataset'" %}
+{% assign projects = site.data.projects.projects | where_exp: "p", "p.status != 'past'" | where_exp: "p", "p.theme == 'alp' or p.theme == 'reading'" %}
+
+<section class="impact impact-4" aria-label="ALP in numbers">
+  <div><b>{{ alp_events.size }}</b><span>workshops at ACL, NAACL, RANLP and MT Summit, 2023–2027</span></div>
+  <div><b>3</b><span>EvaCun shared tasks: translation, lemmatization, and OCR in 2027</span></div>
+  <div><b>{{ alp_pubs.size }}</b><span>lab papers and volumes in NLP, vision and DH venues</span></div>
+  <div><b>8</b><span>languages and scripts, from proto-cuneiform to Old English</span></div>
+</section>
+
+<section class="section split">
+  <div class="prose">
+    <h2>Why a field of its own</h2>
+    <p>Ancient texts break the assumptions of modern NLP. Corpora are tiny, tablets are broken, scripts are logo-syllabic or right-to-left, and every field has its own transliteration conventions. ALP builds methods for these conditions, and it brings philologists, historians, epigraphers and computer scientists to the same table.</p>
+    <p>The lab's work began with Akkadian cuneiform and now covers Sumerian, Hittite, Elamite, proto-cuneiform accounts, Semitic inscriptions and medieval English homilies.</p>
+  </div>
+  <div>
+    <h2>Building the field</h2>
+    <ul class="timeline">
+      {% for e in alp_events %}
+      <li{% if e.upcoming %} class="upcoming"{% endif %}><time>{{ e.date | slice: 0, 4 }}</time><span>{% if e.url %}<a href="{{ e.url }}">{{ e.title | split: ":" | first }}</a>{% else %}{{ e.title | split: ":" | first }}{% endif %}{% if e.place %} · {{ e.place }}{% endif %}{% if e.upcoming %} <span class="tag tag-sand">Upcoming</span>{% endif %}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Models and data you can use</h2><a href="{{ '/tools/' | relative_url }}">All tools and data</a></div>
+  <ul class="tools">
+    {% for t in tools limit: 6 %}
+    <li class="tool">
+      <span class="eyebrow">{{ t.kind }}</span>
+      <h3>{{ t.title }}</h3>
+      <p>{{ t.description }}</p>
+      {% if t.links %}<p class="tool-links">{% for l in t.links limit: 2 %}<a href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Current ALP projects</h2><a href="{{ '/research/' | relative_url }}">All research</a></div>
+  <div class="cards cards-compact">
+    {% for p in projects %}{% include project-card.html project=p compact=true %}{% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Key papers</h2><a href="{{ '/publications/' | relative_url }}">All publications</a></div>
+  <ul class="pubs pubs-short">
+    {% for p in alp_pubs limit: 10 %}{% include publication.html pub=p short=true %}{% endfor %}
+  </ul>
+</section>

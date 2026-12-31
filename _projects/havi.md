@@ -4,7 +4,8 @@ short_name: "Tracing the Signs"
 summary: "Foundation models that read ancient scripts from images and text together."
 status: current
 kind: Research
-order: 11
+order: 2
+featured: true
 partners: "Ahmad Al-Jallad (Ohio State University), Morris Alper (University of Miami), Ethan Fetaya (Bar-Ilan University), Letizia Cerqueglini (Tel Aviv University). Funded by Schmidt Sciences (HAVI Level I, 2027–2029)."
 ---
 

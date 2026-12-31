@@ -1,22 +1,76 @@
-# Lab publications, newest first. Source: Gordin CV (Sep 2026) and the 2023 publications page.
+# Lab publications, newest first. Source: Gordin CV (Sep 2026), the Dec 2026 Degel report list, and the 2023 publications page.
 # type: article | proceedings | chapter | edited | dataset | software | popular
+# Only published or accepted work. Nothing under review or in preparation.
+# selected: true  = shown in "Selected publications" at the top of the page and on the home page.
+# alp: true       = listed on the Ancient Language Processing page.
+
+# ---------- 2027 (accepted) ----------
+- year: 2027
+  type: proceedings
+  authors: A. Niaz, M. Alper, S. Gordin, E. Jiménez
+  title: Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation
+  venue: VisionDocs Workshop, IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027)
+  details: Orlando, accepted
+  url: https://arxiv.org/abs/2611.28712
+  selected: true
+  alp: true
+
+- year: 2027
+  type: proceedings
+  authors: K. Levy, S. Gordin, E.-S. Lincke
+  title: "Woruldende: Eschatological Vocabulary in Old English Homilies"
+  venue: Proceedings of the Computational Humanities Research Conference (CHR 2027)
+  details: Manchester, accepted
+  alp: true
+  confirm: true
 
 # ---------- 2026 ----------
+- year: 2026
+  type: dataset
+  authors: L. Sáenz, S. Bauer, H. Mara, M. Altaweel, S. Gordin
+  title: 3D Dataset of Cuneiform Bearing Objects at the Sulaymaniyah Museum
+  venue: Scientific Data
+  doi: 10.1038/s41597-026-08923-4
+  selected: true
+
+- year: 2026
+  type: article
+  authors: L. Sáenz, S. Gordin
+  title: Two Cuneiform Tablets among the Texts Preserved in the Israel Museum
+  venue: Israel Exploration Journal
+  details: "76/2, 20–35"
+
 - year: 2026
   type: proceedings
   authors: T. Bernstein, S. Gordin, L. Cerqueglini
   title: A Layered Annotation Workflow for Semitic Epigraphy
   venue: Proceedings of the Fourth Workshop on Language Technologies for Historical and Ancient Languages (LT4HALA 2026) @ LREC 2026
-  details: Palma, Mallorca
+  details: Palma, Mallorca, 197–210
   url: https://lrec.elra.info/lrec2026-ws-lt4hala-18
+  alp: true
+
+- year: 2026
+  type: article
+  authors: I. Kizhner, D. Skorinkin, M. Terras, Y. Netzer, M. Lavee
+  title: "Ethnic Minorities in Online Museum Collections: Skews and Bias in Digital Material Culture"
+  venue: Digital Scholarship in the Humanities
+  details: "41, Supplement 1, i123–i150"
+
+- year: 2026
+  type: article
+  authors: E. Filimonov, S. Ben Dor Evian, I. Kizhner
+  title: "A Matter of Size: Quantitative Analysis of Human and Animal Depictions in Egyptian Middle Kingdom Tomb Paintings"
+  venue: Humanities and Social Sciences Communications
+  details: accepted
+  confirm: true
 
 # ---------- 2025 ----------
 - year: 2025
-  type: article
-  authors: L. Sáenz, S. Gordin
-  title: Two Cuneiform Tablets among the Texts Preserved in the Israel Museum
-  venue: Israel Exploration Journal
-  details: in press
+  type: dataset
+  authors: L. Sáenz, S. Bauer, S. Gordin
+  title: Metadata Quality of 3D Models from Sulaymaniyah
+  venue: heiDATA
+  doi: 10.11588/DATA/4FROK0
 
 - year: 2025
   type: proceedings
@@ -24,6 +78,8 @@
   title: "ProtoSnap: Prototype Alignment for Cuneiform Signs"
   venue: The Thirteenth International Conference on Learning Representations (ICLR 2025)
   url: https://openreview.net/forum?id=XHTirKsQV6
+  selected: true
+  alp: true
 
 - year: 2025
   type: proceedings
@@ -31,6 +87,7 @@
   title: "EvaCun 2025 Shared Task: Lemmatization and Token Prediction in Akkadian and Sumerian using LLMs"
   venue: Proceedings of the Second Workshop on Ancient Language Processing (ALP 2025), NAACL 2025
   url: https://aclanthology.org/2025.alp-1.33/
+  alp: true
 
 - year: 2025
   type: proceedings
@@ -38,6 +95,7 @@
   title: "From Clay to Code: Transforming Hittite Texts for Machine Learning"
   venue: Proceedings of the Second Workshop on Ancient Language Processing (ALP 2025), NAACL 2025
   url: https://aclanthology.org/2025.alp-1.10/
+  alp: true
 
 - year: 2025
   type: proceedings
@@ -45,6 +103,7 @@
   title: Assignment of Account Type to Proto-Cuneiform Economic Texts with Multi-Class Support Vector Machines
   venue: Proceedings of the Second Workshop on Ancient Language Processing (ALP 2025), NAACL 2025
   url: https://aclanthology.org/2025.alp-1.3/
+  alp: true
 
 - year: 2025
   type: chapter
@@ -61,12 +120,16 @@
   url: https://aclanthology.org/2025.alp-1.0/
 
 # ---------- 2024 ----------
+  alp: true
+
 - year: 2024
   type: proceedings
   authors: S. Gordin, M. Alper, A. Romach, L. Sáenz, N. Yochai, R. Lalazar
   title: "CuReD: Deep Learning Optical Character Recognition for Cuneiform Text Editions and Legacy Materials"
   venue: Proceedings of the 1st Workshop on Machine Learning for Ancient Languages (ML4AL), ACL 2024
   doi: 10.18653/v1/2024.ml4al-1.14
+  selected: true
+  alp: true
 
 - year: 2024
   type: article
@@ -75,6 +138,7 @@
   venue: it – Information Technology
   details: 66/1, 15–27
   doi: 10.1515/itit-2023-0114
+  alp: true
 
 - year: 2024
   type: article
@@ -99,6 +163,7 @@
   venue: Digital Scholarship in the Humanities
   details: 39/1, 296–307
   doi: 10.1093/llc/fqae002
+  alp: true
 
 - year: 2024
   type: article
@@ -130,6 +195,7 @@
   title: Proceedings of the 1st Workshop on Machine Learning for Ancient Languages (ML4AL 2024)
   venue: Association for Computational Linguistics
   url: https://aclanthology.org/2024.ml4al-1.0
+  alp: true
 
 - year: 2024
   type: edited
@@ -153,6 +219,8 @@
   doi: 10.5281/zenodo.14266302
 
 # ---------- 2023 ----------
+  alp: true
+
 - year: 2023
   type: article
   authors: M. D. Howland, L. Tauxe, S. Gordin, M. Altaweel, B. Cych, E. Ben-Yosef
@@ -160,6 +228,7 @@
   venue: Proceedings of the National Academy of Sciences
   details: 120/52, e2313361120
   doi: 10.1073/pnas.2313361120
+  selected: true
 
 - year: 2023
   type: article
@@ -176,6 +245,8 @@
   venue: PNAS Nexus
   details: 2/5, pgad096
   doi: 10.1093/pnasnexus/pgad096
+  selected: true
+  alp: true
 
 - year: 2023
   type: chapter
@@ -198,6 +269,7 @@
   title: "Proceedings of ALT2023: First Workshop on Ancient Language Translation"
   venue: Asia-Pacific Association for Machine Translation
   url: https://aclanthology.org/2023.alt-1.pdf
+  alp: true
 
 - year: 2023
   type: edited
@@ -205,6 +277,7 @@
   title: Proceedings of the Ancient Language Processing Workshop (RANLP-ALP 2023)
   venue: INCOMA Ltd.
   url: https://aclanthology.org/volumes/2023.alp-1/
+  alp: true
 
 - year: 2023
   type: dataset
@@ -234,6 +307,7 @@
   title: Word Sense Induction with Attentive Context Clustering
   venue: Journal of Data Mining and Digital Humanities
   doi: 10.46298/jdmdh.9175
+  alp: true
 
 - year: 2022
   type: article
@@ -311,6 +385,8 @@
   venue: PLOS ONE
   details: 15/10, e0240511
   doi: 10.1371/journal.pone.0240511
+  selected: true
+  alp: true
 
 - year: 2020
   type: article
@@ -319,6 +395,8 @@
   venue: Proceedings of the National Academy of Sciences
   details: 117/37, 22743–22751
   doi: 10.1073/pnas.2003794117
+  selected: true
+  alp: true
 
 - year: 2005
   type: software

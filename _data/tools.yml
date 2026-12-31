@@ -38,6 +38,16 @@
     - label: Paper (PNAS Nexus 2023)
       url: https://doi.org/10.1093/pnasnexus/pgad096
 
+- title: Sulaymaniyah 3D cuneiform dataset
+  kind: Dataset
+  description: "3D models of 44 cuneiform tablets from the Sulaymaniyah Museum, scanned at about 10 µm, with renderings that bring out faint signs, seals and fingerprints."
+  project: 3d-scanning
+  links:
+    - label: Paper (Scientific Data 2026)
+      url: https://doi.org/10.1038/s41597-026-08923-4
+    - label: Data (heiDATA)
+      url: https://doi.org/10.11588/DATA/4FROK0
+
 - title: MAPA Gazetteer
   kind: Dataset
   description: "Linked open data gazetteer of Uruk and its hinterland in the first millennium BCE, in the Linked Places format."

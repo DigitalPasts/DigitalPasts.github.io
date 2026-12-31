@@ -26,6 +26,14 @@
   kind: paper
   confirm: true
 
+- date: '2025-09'
+  title: 'Measuring Scribal Literacy Through Quantitative Analysis: A Landmark-Based Approach to Cuneiform Signs'
+  speakers: S. Gordin
+  event: DANES 2025
+  kind: paper
+  url: https://doi.org/10.5281/zenodo.17138258
+  confirm: true
+
 - date: '2025-07'
   title: 'Breaking the Unicode Barrier with Niv Louie: Advancing Digital Accessibility through Innovative Screen Reading and Braille Translation Technologies'
   speakers: M. Yeater, S. Gordin, L. Sáenz

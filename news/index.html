@@ -14,13 +14,16 @@ intro: "What the lab has been doing: news, talks, and the workshops and conferen
 {% assign talks_by_year = talks | group_by_exp: "t", "t.date | slice: 0, 4" %}
 <section class="section" id="talks">
   <h2>Talks</h2>
-  {% for y in talks_by_year %}
+  <p class="meta">Lab talks and selected keynotes.</p>
+  {% for y in talks_by_year %}{% assign yr = y.name | plus: 0 %}
+  {% if yr < 2025 and forloop.index0 > 0 %}{% unless opened %}<details class="older"><summary>Earlier talks</summary>{% assign opened = true %}{% endunless %}{% endif %}
   <div class="year-group">
     <h2>{{ y.name }}</h2>
     <ul class="dated-list talks-list">
       {% for t in y.items %}{% include talk.html talk=t %}{% endfor %}
     </ul>
   </div>
+  {% if forloop.last and opened %}</details>{% endif %}
   {% endfor %}
 </section>
 <section class="section" id="events">

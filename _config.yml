@@ -20,16 +20,16 @@ show_confirm: true
 
 # Main navigation, in order
 navigation:
+  - title: ALP
+    url: /alp/
   - title: Research
     url: /research/
-  - title: Tools & Data
-    url: /tools/
-  - title: Publications
-    url: /publications/
+  - title: Teaching
+    url: /teaching/
   - title: People
     url: /people/
-  - title: News
-    url: /news/
+  - title: Publications
+    url: /publications/
 
 # One file per project in _projects/, published at /research/<file-name>/
 collections:
