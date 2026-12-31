@@ -64,6 +64,14 @@
   details: accepted
   confirm: true
 
+- year: 2026
+  type: chapter
+  authors: S. Gordin
+  title: "The Shape of Writing: Morphometric Approaches to Cuneiform Transmission at Ḫattuša and Beyond"
+  venue: "Sprachwissenschaftliche und kulturhistorische Reflexionen: Festschrift zu Ehren von Jörg Klinger"
+  details: "eds. R. M. Czichon, S. Fischer and T. Kitazumi, Gladbeck, PeWe-Verlag, 311–332"
+  alp: true
+
 # ---------- 2025 ----------
 - year: 2025
   type: dataset
