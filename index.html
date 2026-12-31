@@ -25,13 +25,7 @@ title: Digital Pasts Lab
     </figure>
   </section>
 
-  <section class="impact" aria-label="The lab in numbers">
-    <div><b>{{ alp_events.size }}</b><span>international ALP workshops co-organised at ACL venues, 2023–2027</span></div>
-    <div><b>3</b><span>EvaCun shared tasks setting benchmarks for cuneiform NLP</span></div>
-    <div><b>{{ site.data.tools.size }}</b><span>open tools, models, datasets and courses</span></div>
-    <div><b>{{ students.size }}</b><span>PhD and MA students now in the lab</span></div>
-    <div><b>{{ alumni.size }}</b><span>graduates and former research fellows</span></div>
-  </section>
+{% include highlights.html items=site.data.highlights.home %}
 
   <section class="strands">
     <a class="strand" href="{{ '/alp/' | relative_url }}">

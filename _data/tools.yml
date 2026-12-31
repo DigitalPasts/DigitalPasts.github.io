@@ -80,6 +80,15 @@
     - label: Open the story
       url: https://www.arcgis.com/apps/MapJournal/index.html?appid=0d8ea53679044b78b8237690b5e4c842
 
+- title: "From Archive to Data: computational history workshop"
+  kind: Course
+  description: "Bilingual (Hebrew and English) exercises on turning archival sources into data with language models, with slides and a guide (Fulbright Israel workshop, Dec 2026)."
+  links:
+    - label: Exercise site
+      url: https://digitalpasts.github.io/ScHack2026/workshop1612/
+    - label: Slides and exercises (Zenodo)
+      url: https://doi.org/10.5281/zenodo.25344472
+
 - title: eAkkadian
   kind: Course
   description: "An online coursebook for doing Assyriology digitally."

@@ -6,12 +6,7 @@ intro: "We train historians, philologists and archaeologists to treat their sour
 {% assign danes_events = site.data.events | where: "strand", "danes" %}
 {% assign courses = site.data.tools | where: "kind", "Course" %}
 
-<section class="impact impact-4" aria-label="Teaching in numbers">
-  <div><b>3</b><span>tracks at the first DANES Summer School and Hackathon, Turin 2026</span></div>
-  <div><b>3</b><span>DANES conferences organised since 2023</span></div>
-  <div><b>7</b><span>courses and colloquia in digital and computational humanities</span></div>
-  <div><b>2</b><span>special journal issues and an open platform, OpenDANES</span></div>
-</section>
+{% include highlights.html items=site.data.highlights.teaching %}
 
 <section class="section split">
   <div class="prose">

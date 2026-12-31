@@ -8,12 +8,7 @@ intro: "Ancient Language Processing (ALP) is the branch of natural language proc
 {% assign tools = site.data.tools | where_exp: "t", "t.kind == 'Tool' or t.kind == 'Dataset'" %}
 {% assign projects = site.data.projects.projects | where_exp: "p", "p.status != 'past'" | where_exp: "p", "p.theme == 'alp' or p.theme == 'reading'" %}
 
-<section class="impact impact-4" aria-label="ALP in numbers">
-  <div><b>{{ alp_events.size }}</b><span>workshops at ACL, NAACL, RANLP and MT Summit, 2023–2027</span></div>
-  <div><b>3</b><span>EvaCun shared tasks: translation, lemmatization, and OCR in 2027</span></div>
-  <div><b>{{ alp_pubs.size }}</b><span>lab papers and volumes in NLP, vision and DH venues</span></div>
-  <div><b>8</b><span>languages and scripts, from proto-cuneiform to Old English</span></div>
-</section>
+{% include highlights.html items=site.data.highlights.alp %}
 
 <section class="section split">
   <div class="prose">

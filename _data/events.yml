@@ -15,15 +15,16 @@
     1 February 2027.
 
 - date: "2026-12-16"
-  title: "Computational History Workshop: From Archive to Data, Critical Reading in the Age of Language Models"
-  role: Organisers and instructors (Shai Gordin and Stav Klein)
-  place: Historical Society of Israel conference, Jerusalem
+  title: "From Archive to Data: Computational History Workshop"
+  role: Instructors (Shai Gordin, Stav Klein and Yael Assouline)
+  place: Van Leer Jerusalem Institute, with Fulbright Israel and the Historical Society of Israel
+  url: https://digitalpasts.github.io/ScHack2026/workshop1612/
   strand: danes
-  confirm: true
   description: >-
-    A one-day hands-on workshop for history graduate students: turning archival
-    sources into data with language models, and checking critically what the
-    machine returns.
+    A one-day hands-on workshop for history graduate students on turning archival
+    sources into data with language models and reading the output critically.
+    Slides, exercises and an offline copy of the bilingual exercise site are open
+    on Zenodo (doi:10.5281/zenodo.25344472, CC BY 4.0).
 
 - date: "2026-11-17"
   end_date: "2026-12-15"

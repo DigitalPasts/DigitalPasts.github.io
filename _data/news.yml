@@ -7,9 +7,9 @@
   text: "Luis Sáenz and Shai Gordin publish two cuneiform tablets from the Israel Museum in the Israel Exploration Journal (76/2)."
 
 - date: "2026-12-16"
-  text: "Shai Gordin and Stav Klein teach a hands-on workshop for history graduate students on reading archives critically with language models, at the Historical Society of Israel conference in Jerusalem."
+  text: "Shai Gordin, Stav Klein and Yael Assouline teach \"From Archive to Data\", a computational history workshop for graduate students with Fulbright Israel and the Historical Society of Israel at the Van Leer Jerusalem Institute. The slides and exercises are open on Zenodo."
+  url: https://doi.org/10.5281/zenodo.25344472
   strand: danes
-  confirm: true
 
 - date: "2026-12-08"
   text: "ALP 2027, the third Workshop on Ancient Language Processing, is accepted at ACL 2027 in Kyoto, with a new EvaCun shared task on OCR for cuneiform."
@@ -20,7 +20,6 @@
   text: "Our paper on self-supervised learning for cuneiform signs, with LMU Munich, is accepted at the VisionDocs workshop of WACV 2027."
   url: https://arxiv.org/abs/2611.28712
   strand: alp
-  confirm: true
 
 - date: "2026-11-26"
   text: "Scientific Data publishes our open 3D dataset of 44 cuneiform tablets from the Sulaymaniyah Museum, scanned at about 10 µm and processed to reveal faint signs, seal impressions and fingerprints."
