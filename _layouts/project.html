@@ -23,7 +23,7 @@ layout: default
       </dl>
     </aside>
     <div class="prose">
-      {% if page.image %}<img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' }}">{% endif %}
+      {% if page.image %}<figure class="credit-fig project-fig"><img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' }}">{% if page.image_credit %}<figcaption>{{ page.image_credit | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}</figure>{% endif %}
       {{ content }}
       {% if pubs.size > 0 %}
       <h2>Publications</h2>

@@ -6,6 +6,9 @@ featured: true
 order: 3
 status: current
 kind: Digitisation
+image: /images/projects/sulaymaniyah-tablet.jpg
+image_alt: "Shaded 3D model of a cuneiform tablet from the Sulaymaniyah Museum"
+image_credit: "Sáenz et al., [*Scientific Data*](https://doi.org/10.1038/s41597-026-08923-4) 2026, fig. 1 (CC BY-NC-ND 4.0)."
 ---
 
 In 2026 we published an open [3D dataset of 44 cuneiform tablets from the Sulaymaniyah Museum](https://doi.org/10.1038/s41597-026-08923-4) in Iraqi Kurdistan, in *Scientific Data*. The tablets were scanned at about 10 µm resolution and processed in GigaMesh to bring out faint signs, seal impressions and ancient fingerprints, some of which the original editions had missed. The models and their metadata are free to reuse ([heiDATA](https://doi.org/10.11588/DATA/4FROK0)).

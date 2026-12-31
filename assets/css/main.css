@@ -335,3 +335,11 @@ details.older > summary { cursor: pointer; font-weight: 600; color: var(--blue);
   .impact > div:nth-child(-n+2) { border-top: 0; }
   .strands, .split, .spotlights, .pubs-grid, .course-list { grid-template-columns: 1fr; }
 }
+
+/* Figures with credits (Dec 2026 image refresh) */
+.hero-fig, .credit-fig { margin: 0; }
+.credit-fig { margin-top: 24px; }
+.credit-fig img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--radius); }
+.hero-fig figcaption, .credit-fig figcaption { font-size: .85rem; color: var(--muted, #555); margin-top: 8px; line-height: 1.4; }
+.project-fig { margin-top: 0; margin-bottom: 24px; }
+.split > * > h2:first-child { margin-top: 0; }
