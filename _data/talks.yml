@@ -2,6 +2,14 @@
 # kind: keynote | invited | paper | poster | outreach
 # confirm: true = date or venue taken from Drive folder dates, not the CV; please check.
 
+- date: '2026-12-23'
+  title: 'Domain-Specific Self-Supervised Learning for Cuneiform Sign Representation'
+  speakers: A. Niaz, M. Alper, S. Gordin, E. Jiménez
+  event: ISCOL 2026 (Israeli Seminar on Computational Linguistics)
+  place: Hebrew University of Jerusalem
+  kind: poster
+  url: https://arxiv.org/abs/2611.28712
+
 - date: '2026-06'
   title: 'Ancient Language Processing: From Clay to Multimodal Data'
   speakers: S. Gordin
