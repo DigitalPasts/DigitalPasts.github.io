@@ -10,6 +10,20 @@
   kind: poster
   url: https://arxiv.org/abs/2611.28712
 
+- date: '2026-11-18'
+  title: 'Orphans and Archetypes: Linking Unidentified Ritual Fragments to Hittite Textual Traditions through Quantitative Scribal Tradition Mapping'
+  speakers: S. Gordin
+  event: 'AI: Potential for Reconstruction and Analysis of Cuneiform Texts'
+  place: Academy of Sciences and Literature, Mainz, Germany
+  kind: invited
+
+- date: '2026-11-18'
+  title: 'The Babylonian Engine: AI-Driven OCR and Curation as Foundation for Cuneiform Text Reconstruction'
+  speakers: L. Sáenz
+  event: 'AI: Potential for Reconstruction and Analysis of Cuneiform Texts'
+  place: Academy of Sciences and Literature, Mainz, Germany
+  kind: invited
+
 - date: '2026-06'
   title: 'Ancient Language Processing: From Clay to Multimodal Data'
   speakers: S. Gordin
